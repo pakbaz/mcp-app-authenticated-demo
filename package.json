@@ -13,8 +13,8 @@
   },
   "dependencies": {
     "@azure/cosmos": "^4.2.0",
-    "@azure/identity": "^4.5.0",
-    "@azure/msal-node": "^2.16.0",
+    "@azure/identity": "^4.13.1",
+    "@azure/msal-node": "^5.2.2",
     "@modelcontextprotocol/ext-apps": "^1.0.1",
     "@modelcontextprotocol/sdk": "^1.25.2",
     "express": "^5.1.0",
